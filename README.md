@@ -12,7 +12,7 @@
 | 백엔드 | Java 11, Spring MVC 5.3, Spring Security 5.8, MyBatis |
 | 프론트엔드 | JSP, jQuery, Bootstrap 4 |
 | 데이터베이스 | Oracle XE 21c |
-| 실행 환경 | Docker Compose, Tomcat 9, Maven |
+| 실행 환경 | Docker, Docker Compose, Tomcat 9, Maven |
 
 ## 실행 방법
 
