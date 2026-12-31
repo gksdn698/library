@@ -13,20 +13,20 @@ Java와 Spring 교육 과정에서 혼자 만든 첫 웹 프로젝트로, 2026�
 
 | 직접 한 일 | AI(Claude)의 도움 |
 |---|---|
-| 2024년 1인 개발, 당시 못 고친 버그의 증상 기록 | 2026년 보안 점검, 버그 원인 분석과 코드 수정 |
+| 2024년 1인 개발, 당시 못 고친 버그의 증상 기록 | 2026년 Docker 실행 파일 추가, 보안 점검, 버그 원인 분석과 코드 수정 |
 
 ## 기술
 
 | 구분 | 사용 기술 |
 |---|---|
 | 백엔드 | Java 11, Spring MVC 5.3, Spring Security 5.8, MyBatis |
-| 프론트엔드 | JSP, jQuery, Bootstrap 4 |
+| 프론트엔드 | JSP, HTML, CSS, JavaScript, jQuery, Bootstrap 4 |
 | 데이터베이스 | Oracle XE 21c |
-| 실행 환경 | Docker, Docker Compose, Tomcat 9, Maven |
+| 서버, 빌드 | Tomcat 9, Maven |
 
 ## 실행 방법
 
-Docker Desktop만 있으면 됩니다.
+2024년에 만들 때는 Docker를 쓰지 않았습니다. 2026년 12월에 다시 켜려고 AI의 도움으로 실행 파일을 추가했고, 지금은 Docker Desktop만 있으면 켤 수 있습니다.
 
 ```bash
 git clone https://github.com/gksdn698/library.git
@@ -46,6 +46,8 @@ docker compose up --build
 메일 설정이 없으면 회원가입 인증번호는 `docker compose logs web`에서 볼 수 있습니다.
 
 ## 구성도
+
+2026년 12월에 다시 켤 때의 구성입니다.
 
 ```mermaid
 flowchart LR
@@ -76,7 +78,6 @@ flowchart LR
 | 도구 | 쓴 곳 | 고른 이유 |
 |---|---|---|
 | Java, Spring MVC | 웹 개발 | 교육 과정에서 배운 기술로 직접 만들어 보려고 |
-| Docker | 실행 환경 복원 | 2024년에 만든 사이트를 명령 한 번으로 다시 켜려고 |
 
 ## 테이블 관계
 
